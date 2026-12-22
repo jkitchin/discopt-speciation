@@ -7,12 +7,12 @@ name = "discopt-speciation"
 version = "0.2.0"
 description = "Chemical (aqueous/solid) equilibrium plugin for the discopt modeling language"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.12"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "John Kitchin", email = "jkitchin@andrew.cmu.edu" }]
 dependencies = [
-    "discopt>=0.8",
+    "discopt[jax]>=0.17",
     "numpy>=1.24",
     "pydantic>=2",
     "pyyaml>=6",

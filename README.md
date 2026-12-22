@@ -74,7 +74,7 @@ From a clone, for development:
 pip install -e ".[plot]"    # installs discopt from PyPI
 ```
 
-Python 3.10 or later is required.
+Python 3.12 or later is required.
 
 ## Quick start
 
